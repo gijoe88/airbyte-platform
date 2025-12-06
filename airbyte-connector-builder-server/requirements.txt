@@ -252,7 +252,7 @@ unidecode==1.4.0
     # via airbyte-cdk
 url-normalize==2.2.1
     # via requests-cache
-urllib3==2.5.0
+urllib3==2.6.0
     # via
     #   requests
     #   requests-cache
